@@ -32,13 +32,12 @@ Also familiar with **Hibernate / JPA**, **JUnit 5 and MockMvc**, and **Docker** 
 | Project | What it is | Tech |
 |---|---|---|
 | [**query-management**](https://github.com/riteshlagare/query-management) | Role-based support desk. Users raise queries with a category and priority; admins search, filter, respond and resolve. Includes search, pagination and tests. | Spring Boot, Spring Security, JPA, MySQL, Thymeleaf |
+| [**job-tracker-api**](https://github.com/riteshlagare/job-tracker-api) | REST API to track job applications. JWT login, per-user data, search, pagination, stats, Swagger docs, Docker and tests. | Spring Boot, Spring Security, JWT, JPA, MySQL, Docker |
 
-
-More projects are on the way, including a **Job Tracker REST API secured with JWT**, so check back soon.
 
 ## 📚 Currently working on
 
-- Building a REST API with JWT authentication, Swagger docs and Docker
+- Adding more projects with Spring Boot and Hibernate / JPA
 - Practising data structures and algorithms in Java
 - Deepening my Hibernate / JPA knowledge
 
